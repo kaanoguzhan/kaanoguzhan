@@ -40,7 +40,7 @@ frameworks:
 
 inference:
   - vLLM
-  - Ollama
+  - llama.cpp
 
 infrastructure:
   - Docker
