@@ -57,11 +57,11 @@ databases:
 ## 🧪 `$ cat ml_journey.log`
 
 ```text
-[2013-NOW] Classical ML         ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░░  SVM, Trees
-[2015-NOW] Deep Learning        ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░  CNN, LSTM, NLP
-[2018-NOW] Transformers & LLMs  ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░  Fine-tuning
-[2023-NOW] GenAI                ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░  Multi-agent, Local inference
-[2024-NOW] Agents               ▓▓▓▓▓▓▓▓▓▓▓▓░░░░░░░░  RAG, MCP
+[2024-NOW] Agentic Development  ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░  RAG, MCP, Skills, Agents, ...
+[2023-NOW] GenAI                ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░  Diffusion, Local inference, ...
+[2018-NOW] Transformers & LLMs  ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░  Fine-tuning, BERT, ...
+[2015-NOW] Deep Learning        ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░  CNN, LSTM, NLP, ...
+[2013-NOW] Classical ML         ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░░  SVM, Trees, ...
 ```
 
 ---
